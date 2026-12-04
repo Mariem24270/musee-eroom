@@ -1,0 +1,7 @@
+node_modules
+dist
+
+# Captures locales (non publiées)
+/graph-clair.png
+/graph-sombre.png
+/popup-reel.png
